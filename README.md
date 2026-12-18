@@ -46,3 +46,7 @@ python training/policy_loss.py
 ```
 
 The demo uses a small illustrative scorer. The production weights, full dataset, search implementation and Lichess client remain private.
+
+## License
+
+The [MIT license](LICENSE) applies only to Dhiraj Bhosale’s original source code. Puzzle data, game records, predictions, model weights and third-party material are excluded. The [Lichess puzzle database](https://database.lichess.org/#puzzles) is CC0.
