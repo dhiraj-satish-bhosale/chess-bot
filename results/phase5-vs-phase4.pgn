@@ -1,0 +1,403 @@
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1-0"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3
+Qc7 9. O-O-O Nbd7 10. g4 b5 11. Bxf6 Nxf6 12. g5 Nd7 13. f5 Bxg5+ 14. Kb1 Ne5
+15. Qh5 Be3 16. Nxe6 Bxe6 17. fxe6 O-O 18. Nd5 Qc5 19. e7 Rfe8 20. Bh3 Bh6 21.
+Rhg1 Kh8 22. Rgf1 a5 23. Rxf7 Nxf7 24. Qxf7 b4 25. Bd7 Rg8 26. e8=Q Raxe8 27.
+Bxe8 a4 28. Bxa4 Ra8 29. Bb3 Bd2 30. Rf1 h6 31. Ne7 Qd4 32. Ng6+ Kh7 33. Nf8+
+Rxf8 34. Qxf8 Qxe4 35. Bg8+ Kg6 36. Bf7+ Kg5 37. Qxg7+ Qg6 38. Qxg6+ Kh4 39.
+Qh5# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "1-0"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 Be7 8. Qf3
+Qc7 9. O-O-O Nbd7 10. g4 b5 11. Bxf6 Nxf6 12. g5 Nd7 13. f5 Bxg5+ 14. Kb1 Ne5
+15. Qh5 Be3 16. Nxe6 Bxe6 17. fxe6 O-O 18. Nd5 Qc5 19. e7 Rfe8 20. Bh3 Nc4 21.
+Bd7 Bd4 22. c3 Be5 23. Bxe8 Rxe8 24. Rhf1 g6 25. Qf3 f5 26. exf5 gxf5 27. Qxf5
+Na3+ 28. bxa3 a5 29. Qf8+ Rxf8 30. exf8=Q# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "0-1"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Ne2 dxc4 7. Bxc4 c5 8. O-O
+Nc6 9. a3 Bxc3 10. bxc3 b6 11. Bb2 Bb7 12. Ng3 Na5 13. Be2 Rc8 14. Rc1 Qd5 15.
+Bf3 Qd7 16. Bxb7 Qxb7 17. c4 Rfd8 18. Qe2 cxd4 19. exd4 Qa6 20. d5 Nxc4 21.
+Bxf6 gxf6 22. dxe6 fxe6 23. Qxe6+ Kg7 24. Qe7+ Kg6 25. Qe4+ Kf7 26. Qxh7+ Ke6
+27. Rfe1+ Ne5 28. Rxc8 Qxc8 29. f4 Qc5+ 30. Kh1 Qc3 31. Rf1 Ng4 32. f5+ Kd5 33.
+Rd1+ Kc6 34. Rf1 Ne3 35. Rg1 Ng4 36. h3 Qxg3 37. Rc1+ Kb5 38. a4+ Ka6 39. hxg4
+Qxg4 40. Rc7 Rd1+ 41. Kh2 Qf4+ 42. g3 Qf2+ 43. Kh3 Rh1+ 44. Kg4 Qe2+ 45. Kf4
+Rf1# 0-1
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "1/2-1/2"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 dxc4 7. Bxc4 c5 8. O-O
+Nc6 9. a3 Bxc3 10. bxc3 b6 11. Bb2 Bb7 12. Qe2 Na5 13. Ba2 Rc8 14. Rfd1 Qe7 15.
+Rac1 Rfd8 16. Ne5 Nd7 17. Nxd7 Rxd7 18. f3 c4 19. e4 b5 20. a4 a6 21. axb5 axb5
+22. Ra1 Nc6 23. Bb1 b4 24. Qxc4 bxc3 25. Bxc3 Ne5 26. Qb3 Nxf3+ 27. gxf3 Qg5+
+28. Kf2 Qh4+ 29. Kg2 Qg5+ 30. Kf2 Qh4+ 31. Kg2 Qg5+ 32. Kf2 1/2-1/2
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3
+d5 9. exd5 Nxd5 10. Nxe5 Nxe5 11. Rxe5 c6 12. d4 Bd6 13. Re1 Qh4 14. g3 Qh3 15.
+Re4 Bf5 16. Rh4 Qxh4 17. gxh4 Rfe8 18. Nd2 Nf4 19. Nf3 Ne2+ 20. Kg2 Bh3+ 21.
+Kxh3 h5 22. Ng5 Re7 23. Qd3 Ng1+ 24. Kg2 Re1 25. Qh7+ Kf8 26. Qh8+ Ke7 27. Qxa8
+Ne2 28. Qb7+ Ke8 29. Bxf7+ Kf8 30. Nh7# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. c3
+d5 9. exd5 Nxd5 10. Nxe5 Nxe5 11. Rxe5 c6 12. d4 Bd6 13. Re1 Qh4 14. g3 Qh3 15.
+Re4 Bf5 16. Rh4 Qxh4 17. gxh4 Rfe8 18. Nd2 Nf4 19. Nf3 Bh3 20. Bxf4 Bxf4 21.
+Ng5 Bxg5 22. hxg5 Re4 23. Qf3 Rg4+ 24. Kh1 Bg2+ 25. Qxg2 Rxg2 26. Kxg2 Kf8 27.
+Re1 a5 28. a4 b4 29. Re5 bxc3 30. bxc3 Rb8 31. Bc4 Ra8 32. Rc5 Ke7 33. Rxc6 Rb8
+34. Rc7+ Kd6 35. Rxf7 Rc8 36. Bb5 Rxc3 37. Rxg7 Kd5 38. Rxh7 Kxd4 39. g6 Ke5
+40. g7 Rc8 41. Rh8 Rc7 42. g8=Q Kd4 43. Rh4+ Kc3 44. Qg3+ Kb2 45. Qxc7 Ka3 46.
+Qxa5 Kb2 47. Qb4+ Ka1 48. Rd4 Ka2 49. Rd2+ Ka1 50. Qb2# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1-0"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nb6 6. Nf3 Nc6 7. O-O Be7 8.
+d3 O-O 9. a3 a5 10. Be3 Be6 11. Rc1 a4 12. Bxb6 cxb6 13. Nxa4 b5 14. Nc5 Bxc5
+15. Rxc5 Qb6 16. b4 Rxa3 17. Nxe5 Nxb4 18. d4 Rd8 19. e3 Qxc5 20. dxc5 Rxd1 21.
+Rxd1 g6 22. Bxb7 Rc3 23. c6 Nd5 24. e4 Nc7 25. Nd7 b4 26. Nf6+ Kg7 27. Nd5 Nxd5
+28. exd5 Bg4 29. Rb1 b3 30. d6 b2 31. Rxb2 Rc1+ 32. Kg2 Be6 33. d7 Bd5+ 34. f3
+Rd1 35. d8=Q Be6 36. Qxd1 h5 37. c7 h4 38. c8=Q h3+ 39. Kf2 Bxc8 40. Bxc8 g5
+41. Bxh3 g4 42. Bxg4 Kf6 43. Qd4+ Kg6 44. Rb6+ f6 45. Qxf6+ Kh7 46. Qh6+ Kg8
+47. Be6# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "1-0"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nb6 6. Nf3 Nc6 7. O-O Be7 8.
+d3 O-O 9. a3 a5 10. Be3 Be6 11. Rc1 a4 12. Bxb6 cxb6 13. Nxa4 b5 14. Nc5 Bxc5
+15. Rxc5 Qb6 16. b4 Rxa3 17. Nxe5 Nxb4 18. Qc1 Ra2 19. d4 Rxe2 20. Qb1 Na6 21.
+Rxb5 Qxd4 22. Nf3 Qf6 23. Rxb7 Bd5 24. Rb6 Bxf3 25. Rxf6 Bxg2 26. Rxa6 Bxf1 27.
+Kxf1 Rd2 28. Ra2 Rdd8 29. Kg2 g6 30. Qb7 Rb8 31. Qc7 Rbc8 32. Qf4 Rfe8 33. Ra7
+Rf8 34. h4 h5 35. Qh6 Rc6 36. Qf4 Re6 37. Qc7 Rf6 38. Qe7 Kg7 39. Qe5 Rd8 40.
+Rb7 Rd2 41. Rb2 Rxf2+ 42. Rxf2 Kh7 43. Qxf6 g5 44. Qxf7+ Kh8 45. Rf6 gxh4 46.
+Rh6# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "5"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1-0"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. Be3 Qb6 8. Nc3
+Qxb2 9. Nb5 O-O-O 10. dxc5 Qxc2 11. Nd6+ Bxd6 12. cxd6 Qxd1 13. Rfxd1 f6 14.
+Bb5 fxe5 15. Bxc6 bxc6 16. Nxe5 Rxd6 17. Nf7 Rd7 18. Nxh8 Ne7 19. Nf7 Ng6 20.
+Ng5 h6 21. Nf3 e5 22. Bc5 Bg4 23. h3 Bxf3 24. gxf3 Nf4 25. Kh2 Rf7 26. Rac1 Kd7
+27. Bxa7 Ne2 28. Rc2 Nf4 29. Be3 Ne6 30. Kg2 g5 31. a4 d4 32. Bd2 Kd6 33. a5 c5
+34. Rb1 Kd5 35. a6 c4 36. Rb5+ Kc6 37. Rxe5 c3 38. Rxe6+ Kd5 39. Rxh6 cxd2 40.
+Rxd2 Ra7 41. Rb6 Kc5 42. Rg6 Kc4 43. Rxg5 Rxa6 44. Rg4 Rd6 45. h4 Kc3 46. Rdxd4
+Rxd4 47. Rxd4 Kb2 48. h5 Kc3 49. Re4 Kd3 50. h6 Kd2 51. h7 Kd3 52. h8=Q Kc2 53.
+Qd4 Kb3 54. Re3+ Kc2 55. Qc3+ Kb1 56. Re1+ Ka2 57. Ra1# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "5"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "0-1"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 c5 6. O-O Nc6 7. Be3 cxd4 8. Nxd4
+Nxd4 9. Bxd4 Ne7 10. Nd2 Nc6 11. Nb3 Be7 12. f4 Nxd4 13. Nxd4 Be4 14. Bb5+ Kf8
+15. f5 exf5 16. Nxf5 Qb6+ 17. Kh1 Qxb5 18. Qg4 Bxf5 19. Rxf5 g6 20. Raf1 gxf5
+21. Rxf5 Rg8 22. Rxf7+ Kxf7 23. e6+ Kf6 24. Qf3+ Kxe6 25. Qh3+ Kd6 26. Qh6+ Rg6
+27. Qf4+ Kc6 28. h4 Rf8 29. Qd2 Qf1+ 30. Kh2 Bd6+ 31. g3 Bxg3# 0-1
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "6"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1-0"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. d5 a5 8. O-O Na6
+9. Be3 Ng4 10. Bg5 f6 11. Bh4 Nh6 12. Ne1 Nc5 13. Nd3 Nxd3 14. Bxd3 Qe8 15. f3
+f5 16. Nb5 Qf7 17. Rc1 Bf6 18. Bxf6 Qxf6 19. Nxc7 Rb8 20. Ne6 Bxe6 21. dxe6
+Qxe6 22. c5 dxc5 23. Bc4 Rfe8 24. Bxe6+ Rxe6 25. Rxc5 b6 26. Rc7 Nf7 27. Qd7
+Rf6 28. Rfc1 Rf8 29. Rc8 Rd6 30. Rxf8+ Kxf8 31. Rc8+ Kg7 32. Qe7 Rd1+ 33. Kf2
+Rd2+ 34. Kg3 f4+ 35. Kh3 h5 36. Qf8+ Kf6 37. Rc6+ Kg5 38. Qxf7 Rd6 39. Rxd6 Kh6
+40. Qxg6# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "6"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "1-0"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. d5 a5 8. O-O Na6
+9. Be3 Ng4 10. Bg5 f6 11. Bd2 f5 12. Ng5 Nc5 13. h3 Nf6 14. exf5 gxf5 15. f4 e4
+16. Be3 h6 17. Ne6 Nxe6 18. dxe6 Bxe6 19. g4 fxg4 20. hxg4 Qd7 21. f5 Bf7 22.
+Qd2 Kh7 23. Kg2 Rae8 24. Rh1 Ng8 25. Rag1 c6 26. f6 Nxf6 27. Bxh6 e3 28. Bxe3+
+Kg8 29. Rh3 Nxg4 30. Bxg4 Qxg4+ 31. Kh2 Qxg1+ 32. Kxg1 Bxc4 33. Qg2 Rxe3 34.
+Rxe3 d5 35. Rg3 Rf7 36. b3 Ba6 37. Nd1 Kf8 38. Nf2 Bd4 39. Rf3 Rxf3 40. Qxf3+
+Ke7 41. Kg2 Kd6 42. Qf4+ Be5 43. Qf8+ Kc7 44. Qe7+ Kb6 45. Qxe5 Ka7 46. Qd4+
+Kb8 47. Nd3 Kc7 48. Nc5 Bb5 49. a4 Ba6 50. Nxa6+ bxa6 51. Qc5 Kd7 52. Qxa5 Kd6
+53. Qxa6 d4 54. Qd3 c5 55. a5 Kc6 56. a6 Kb6 57. Qc4 d3 58. Qxd3 Kc6 59. a7 Kb7
+60. Qd7+ Kb6 61. a8=Q c4 62. Qaa7# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "7"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1-0"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 Qb6 8. Na4
+Qa5+ 9. c3 cxd4 10. Nxd4 Nxd4 11. Bxd4 b5 12. b4 Qxa4 13. Qxa4 bxa4 14. Bb5 a5
+15. bxa5 Rxa5 16. Rb1 Bc5 17. Bxc5 Ba6 18. Bxa6 Rxa6 19. Bd6 f6 20. Kd2 Kf7 21.
+Rb7 Rd8 22. Rhb1 Ke8 23. Kd3 Rxd6 24. exd6 Nc5+ 25. Kd4 Nxb7 26. Rxb7 Rxd6 27.
+Rxg7 Rc6 28. Rxh7 Rc4+ 29. Kd3 Rxf4 30. g3 Rf2 31. a3 e5 32. c4 Rf3+ 33. Ke2
+Rxa3 34. cxd5 Ra2+ 35. Kd3 a3 36. d6 Rb2 37. Ra7 a2 38. Ke4 Kd8 39. Kf5 Rf2+
+40. Ke6 Kc8 41. d7+ Kb8 42. Rxa2 Rxa2 43. d8=Q+ Kb7 44. Qd5+ Kc7 45. Qxa2 e4
+46. Qe2 Kb6 47. Kxf6 Kc7 48. Qxe4 Kd8 49. g4 Kc8 50. g5 Kd8 51. g6 Kc8 52. g7
+Kd8 53. g8=Q+ Kd7 54. h3 Kc7 55. h4 Kd7 56. h5 Kc7 57. h6 Kd7 58. h7 Kc7 59.
+h8=Q Kb6 60. Qh5 Kc7 61. Qd8+ Kxd8 62. Qh8+ Kd7 63. Qd8+ Kxd8 64. Qb7 Ke8 65.
+Qc8# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "7"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "1-0"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7 5. f4 c5 6. Nf3 Nc6 7. Be3 cxd4 8. Nxd4
+Bc5 9. Qd2 O-O 10. O-O-O Nxd4 11. Bxd4 Bxd4 12. Qxd4 a6 13. Bd3 b5 14. f5 Qb6
+15. Qf4 b4 16. Ne2 Nc5 17. f6 g6 18. Qh6 Nxd3+ 19. Kb1 g5 20. Qg7# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "8"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1-0"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3
+a6 9. O-O c5 10. Qe2 Bb7 11. Rd1 Qb6 12. a4 b4 13. Nb1 Be7 14. Nbd2 O-O 15. Nc4
+Qc7 16. b3 Ne4 17. Bb2 Ndf6 18. Rac1 Rac8 19. Nce5 Nc3 20. Bxc3 bxc3 21. Rxc3
+Qa5 22. Rdc1 cxd4 23. Rxc8 Rxc8 24. Rxc8+ Bxc8 25. Nc6 Qc5 26. Nxe7+ Qxe7 27.
+Nxd4 Qa3 28. h3 Nd5 29. Qc2 Bd7 30. Bxh7+ Kh8 31. Be4 Qa1+ 32. Kh2 Nc3 33. Nf3
+Nxe4 34. Qxe4 Qb2 35. Ng5 g6 36. Nxf7+ Kg7 37. Ne5 Be8 38. Qb7+ Kh6 39. Ng4+
+Kg5 40. Qe7+ Kf5 41. Qxe8 Qxb3 42. Qf7+ Ke4 43. Qf4+ Kd3 44. Ne5+ Ke2 45. Nxg6
+Kf1 46. Ne5 Qd5 47. Qc4+ Ke1 48. Qxd5 exd5 49. f4 Kf2 50. f5 Kxe3 51. f6 d4 52.
+f7 d3 53. Nxd3 Kxd3 54. f8=Q Kc4 55. Qa8 Kb4 56. Qxa6 Kc5 57. Qb5+ Kd4 58. a5
+Kc3 59. a6 Kd4 60. a7 Kc3 61. a8=Q Kd2 62. Qe4 Kc1 63. Qbb1+ Kd2 64. Qed3# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "8"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "0-1"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3
+a6 9. O-O c5 10. Qe2 Bb7 11. Rd1 Rc8 12. a4 b4 13. Nb1 Qa5 14. Nbd2 Be7 15. Nc4
+Qc7 16. Nce5 Nxe5 17. dxe5 c4 18. exf6 cxd3 19. Qxd3 gxf6 20. Bd2 Bxf3 21. gxf3
+Rg8+ 22. Kh1 Qb7 23. e4 Rd8 24. Qe2 f5 25. exf5 exf5 26. Bf4 Rxd1+ 27. Rxd1 Rg6
+28. Bd6 Re6 29. Qc2 Qxf3+ 30. Kg1 Bxd6 31. Qc8+ Ke7 32. Qc7+ Kf8 33. Qd8+ Kg7
+34. Qg5+ Rg6 35. Qxg6+ hxg6 36. Rxd6 b3 37. Rxa6 Qe2 38. Rb6 Qxb2 39. a5 Qa2
+40. a6 b2 41. Kg2 b1=Q 42. Rxb1 Qxa6 43. h4 Qc6+ 44. Kg3 Qc3+ 45. f3 Qe5+ 46.
+Kg2 Qf4 47. Rh1 Kh6 48. Kf2 Kh5 49. Kg2 Qd2+ 50. Kg3 f4+ 51. Kh3 Qf2 52. Rg1
+Qxh4+ 53. Kg2 Qg3+ 54. Kf1 Qxf3+ 55. Ke1 Qe3+ 56. Kf1 f3 57. Rh1+ Kg4 58. Rg1+
+Kf4 59. Rg4+ Ke5 60. Re4+ Qxe4 61. Kf2 Kf4 62. Kg1 Kg3 63. Kf1 Qb1# 0-1
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "9"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1/2-1/2"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Nbd2 a6 8. Bb3
+Ba7 9. Re1 Ne7 10. Nf1 Ng6 11. Ng3 h6 12. h3 c6 13. d4 Re8 14. Be3 Qe7 15. Qd2
+Kh7 16. Rad1 Be6 17. Bc2 Rad8 18. Nf5 Bxf5 19. exf5 e4 20. fxg6+ fxg6 21. Nh2
+d5 22. Nf1 Bb8 23. Bf4 Bxf4 24. Qxf4 Nh5 25. Qe5 Qf7 26. Qh2 Rf8 27. Re2 Nf4
+28. Re3 Nxh3+ 29. Rxh3 Qxf2+ 30. Kh1 Qxc2 31. Ne3 Qxb2 32. Ng4 Qe2 33. Rxh6+
+gxh6 34. Qxh6+ Kg8 35. Qxg6+ Kh8 36. Qh6+ Kg8 37. Qg6+ Kh8 38. Qh6+ Kg8 39.
+Qg6+ 1/2-1/2
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "9"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "1/2-1/2"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Nbd2 a6 8. Bb3
+Ba7 9. Re1 Ne7 10. Nf1 Ng6 11. Ng3 h6 12. h3 c6 13. d4 Re8 14. Be3 Qe7 15. Qd2
+Kh7 16. Rad1 Be6 17. Bc2 Rad8 18. Nf5 Bxf5 19. exf5 e4 20. fxg6+ fxg6 21. Nh2
+d5 22. Nf1 Bb8 23. Bf4 Bxf4 24. Qxf4 Nh5 25. Qe5 Qf7 26. Qh2 Rf8 27. Re2 Nf4
+28. Re3 Nxh3+ 29. Rxh3 Qxf2+ 30. Kh1 Qxc2 31. Ne3 Qxb2 32. Ng4 Qe2 33. Rxh6+
+gxh6 34. Qxh6+ Kg8 35. Qxg6+ Kh8 36. Qh6+ Kg8 37. Qg6+ Kh8 38. Qh6+ Kg8 39.
+Qg6+ 1/2-1/2
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "10"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1/2-1/2"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bc4 c5 8.
+Ne2 O-O 9. O-O Nc6 10. Be3 b6 11. dxc5 bxc5 12. Bxc5 Qa5 13. Bd4 Nxd4 14. cxd4
+Bb7 15. f3 Rac8 16. Rc1 Rfd8 17. Qb3 Ba6 18. Bxf7+ Kh8 19. Bc4 Bxc4 20. Rxc4
+Rxc4 21. Qxc4 Qd2 22. Kh1 Bxd4 23. Nxd4 Rxd4 24. Qc8+ Kg7 25. Qe6 Rd7 26. Qe5+
+Kf7 27. h3 Qxa2 28. Ra1 Qe2 29. Qf4+ Kg7 30. Qe5+ Kf7 31. Qf4+ Kg7 32. Qe5+ Kf7
+1/2-1/2
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "10"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "0-1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 7. Bc4 c5 8.
+Ne2 O-O 9. O-O Nc6 10. Be3 Bg4 11. f3 Na5 12. Bd3 cxd4 13. cxd4 Be6 14. d5 Bxa1
+15. Qxa1 Bd7 16. Bh6 f6 17. Bxf8 Qxf8 18. Nd4 Rc8 19. Rc1 Qd8 20. Rxc8 Qxc8 21.
+Qb2 Qc5 22. Kf1 Nc4 23. Bxc4 Qxc4+ 24. Kf2 b6 25. Ke3 Kf7 26. Qc2 Qf1 27. Qc7
+Qe1+ 28. Ne2 Bb5 29. Qc2 Bxe2 30. Qxe2 Qg1+ 31. Kf4 Qxh2+ 32. Ke3 Qg1+ 33. Kd3
+h5 34. e5 Qc5 35. e6+ Kg7 36. Qe4 Qa3+ 37. Ke2 Qxa2+ 38. Ke3 Qa3+ 39. Kf4 Qc1+
+40. Kg3 Qc7+ 41. Kh3 a5 42. d6 Qxd6 43. g4 hxg4+ 44. fxg4 b5 45. g5 fxg5 46.
+Kg4 a4 47. Kxg5 Qg3+ 48. Qg4 Qxg4+ 49. Kxg4 a3 50. Kg5 a2 51. Kf4 a1=Q 52. Ke4
+Qf6 53. Kd5 b4 54. Kc6 b3 55. Kd7 b2 56. Kc6 b1=Q 57. Kd5 Qb6 58. Ke4 Qf5# 0-1
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "11"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "0-1"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 e6 5. Nc3 Qc7 6. Be3 a6 7. Be2 Nf6 8.
+O-O Bb4 9. Nxc6 dxc6 10. Qd4 c5 11. Qd3 O-O 12. f4 Rd8 13. Qc4 b5 14. Qb3 Bb7
+15. e5 Nd5 16. Nxd5 Bxd5 17. c4 bxc4 18. Bxc4 Rab8 19. Qc2 Bxc4 20. Qxc4 Bd2
+21. Bxd2 Rxd2 22. b3 Qc6 23. Rf2 Rxf2 24. Kxf2 Rd8 25. Rc1 Rd2+ 26. Ke3 Qxg2
+27. Rf1 Rxa2 28. Qd3 h5 29. Qd8+ Kh7 30. Qd3+ g6 31. Rf3 Qxh2 32. f5 Qxe5+ 33.
+Qe4 Qxe4+ 34. Kxe4 exf5+ 35. Kd5 h4 36. Kxc5 Kh6 37. b4 Kg5 38. Kb6 Kg4 39. Rb3
+h3 40. Rb1 h2 41. b5 axb5 42. Kxb5 f4 43. Kc4 f3 44. Kd3 f2 45. Ke3 Kg3 46. Rf1
+Kg2 47. Rb1 f1=Q 48. Rxf1 Kxf1 49. Kf4 h1=Q 50. Ke5 Qf3 51. Kd6 Re2 52. Kc7 Qd3
+53. Kb7 Rc2 54. Kb6 Qb3+ 55. Ka7 Ra2# 0-1
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "11"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "1/2-1/2"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 e6 5. Nc3 Qc7 6. Be3 a6 7. Be2 Nf6 8.
+O-O Bb4 9. Nxc6 dxc6 10. Qd4 c5 11. Qd3 O-O 12. Rad1 b5 13. a3 Bxc3 14. Qxc3
+Nxe4 15. Qd3 Bb7 16. f3 Nf6 17. Qd6 Rac8 18. Qxc7 Rxc7 19. c4 b4 20. axb4 cxb4
+21. Bb6 Rc6 22. Ba5 b3 23. Rd3 Rxc4 24. Rxb3 Ra4 25. Rxb7 Rxa5 26. Rc1 Nd5 27.
+Ra7 Ra2 28. Bxa6 Rxb2 29. Rc8 Rxc8 30. Bxc8 g6 31. h4 Ne3 32. g4 Rg2+ 33. Kh1
+Rf2 34. Ra8 Kg7 35. Bb7 Rb2 36. Be4 Nf1 37. Kg1 Ng3 38. Bd3 Rd2 39. Bc4 Ne2+
+40. Kf2 Nf4+ 41. Ke3 Rc2 42. Kxf4 Rxc4+ 43. Kg3 h6 44. Ra7 g5 45. hxg5 hxg5 46.
+Ra5 Kg6 47. Rb5 f6 48. Rb6 e5 49. Ra6 Rf4 50. Ra8 Rb4 51. Rg8+ Kf7 52. Rh8 Rb3
+53. Rh7+ Kg6 54. Re7 Ra3 55. Kf2 Ra2+ 56. Kg3 Ra3 57. Kf2 Ra2+ 58. Kg3 Ra1 59.
+Kf2 Ra3 60. Ke2 Ra2+ 61. Ke3 Ra3+ 62. Kf2 1/2-1/2
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "12"]
+[White "Phase 5"]
+[Black "Phase 4"]
+[Result "1-0"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 c6 8. Qc2
+h6 9. Bh4 Nbd7 10. Nge2 Re8 11. O-O Nf8 12. Rae1 Be6 13. f3 Rc8 14. Bf2 c5 15.
+dxc5 Bxc5 16. Qd2 a6 17. Nd4 b5 18. Nxe6 Nxe6 19. Bb1 d4 20. exd4 Bxd4 21. Ne4
+Bxf2+ 22. Qxf2 Nf4 23. Nxf6+ Qxf6 24. Rxe8+ Rxe8 25. Re1 Rxe1+ 26. Qxe1 g6 27.
+Qd2 Qd4+ 28. Qxd4 Ne2+ 29. Kf2 Nxd4 30. Ke3 Ne6 31. b4 Kf8 32. Be4 Ke7 33. Bb7
+Nc7 34. Kd4 Kd6 35. f4 f6 36. g4 g5 37. f5 Kd7 38. Kc5 Kd8 39. Kb6 Kd7 40. Bxa6
+Nd5+ 41. Kc5 Ne3 42. Bxb5+ Kc7 43. h3 Ng2 44. a4 Nf4 45. a5 Nxh3 46. a6 Nf2 47.
+Bc6 Nd3+ 48. Kb5 Ne5 49. a7 Nxc6 50. a8=Q Nd4+ 51. Kc5 Nb3+ 52. Kc4 Nd2+ 53.
+Kd5 Nf3 54. Qc6+ Kb8 55. Qd7 Ne5 56. Qg7 Nxg4 57. Kc6 Ne5+ 58. Kb6 Nc4+ 59. Kc5
+Ne5 60. Kb6 Nc4+ 61. Kc5 Ne5 62. b5 g4 63. b6 Nd3+ 64. Kc6 Ne5+ 65. Kd6 Nc4+
+66. Kc5 Nxb6 67. Kxb6 Kc8 68. Qc7# 1-0
+
+[Event "Paired 80 sims"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "12"]
+[White "Phase 4"]
+[Black "Phase 5"]
+[Result "0-1"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 c6 8. Qc2
+h6 9. Bh4 Nbd7 10. Nge2 Re8 11. O-O Nf8 12. Rae1 Be6 13. f3 Rc8 14. Bf2 c5 15.
+dxc5 Bxc5 16. Qd2 a6 17. Nd4 Bb4 18. Rc1 Qa5 19. a3 Bxc3 20. Rxc3 Rxc3 21. bxc3
+Qxa3 22. Rb1 b5 23. h3 Rc8 24. Rb3 Qa1+ 25. Kh2 Qa5 26. Qb2 Bd7 27. Ra3 Qb6 28.
+Qa1 Ra8 29. e4 dxe4 30. fxe4 Qd6+ 31. Bg3 Qe7 32. e5 Nh5 33. Rxa6 Rxa6 34. Qxa6
+Nxg3 35. Kxg3 Qxe5+ 36. Kf2 b4 37. Nf3 Qc5+ 38. Kg3 bxc3 39. Bc2 Bf5 40. Bxf5
+Qxf5 41. Qc4 c2 42. Nd4 Qg5+ 43. Kh2 c1=Q 44. Qxc1 Qxc1 45. Nf3 Qf4+ 46. Kg1
+Ne6 47. Kf2 Ng5 48. Ke2 Nxf3 49. Kf2 Ng5+ 50. Kg1 Qg3 51. Kf1 Ne4 52. Ke2 Qxg2+
+53. Ke3 Qxh3+ 54. Kd4 Qe6 55. Ke3 f5 56. Kd4 Nf6 57. Kd3 Qe4+ 58. Kc3 f4 59.
+Kd2 f3 60. Kc3 f2 61. Kb2 f1=Q 62. Kb3 Qff3+ 63. Kb2 Qee2+ 64. Kc1 Qh1# 0-1
