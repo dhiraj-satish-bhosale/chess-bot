@@ -1,10 +1,14 @@
-# AlphaZero Chess Bot
+# Chess Bot · Neural move selection and Monte Carlo Tree Search
+
+**[Try the 128-position challenge](https://dhiraj-satish-bhosale.github.io/chess-bot/)** · [Start with a move the network missed](https://dhiraj-satish-bhosale.github.io/chess-bot/#JJKk1)
+
+Choose a move, then compare it with the puzzle solution and the network's prediction before search. The board uses recorded predictions from training positions. You can explore the 29 misses without an account or a local installation.
 
 [Watch @dhirajbhosale on Lichess](https://lichess.org/@/dhirajbhosale) · [Browse the positions](data/positions.csv) · [Inspect the training loss](training/policy_loss.py) · [Replay 24 games](results/phase5-vs-phase4.pgn)
 
 I built a chess engine on a laptop with a 4 GB RTX 2050. A residual neural network proposes moves and estimates who is ahead. Monte Carlo Tree Search uses both predictions to decide which replies to explore before the clock runs out.
 
-## Lichess ratings
+## Lichess ratings · 18 December 2026
 
 | Bullet | Blitz | Rapid | Classical |
 | ---: | ---: | ---: | ---: |
